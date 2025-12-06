@@ -1,8 +1,0 @@
-scan_id,target,timestamp,package,version,type,vulnerability_id,severity,fixed_version
-AlDanial-cloc,https://github.com/AlDanial/cloc,2025-11-23T02:55:03.619207,actions/checkout,v1,github-action,None,None,N/A
-AlDanial-cloc,https://github.com/AlDanial/cloc,2025-11-23T02:55:03.619207,actions/checkout,v4,github-action,None,None,N/A
-AlDanial-cloc,https://github.com/AlDanial/cloc,2025-11-23T02:55:03.619207,actions/checkout,v4,github-action,None,None,N/A
-AlDanial-cloc,https://github.com/AlDanial/cloc,2025-11-23T02:55:03.619207,actions/download-artifact,v4,github-action,None,None,N/A
-AlDanial-cloc,https://github.com/AlDanial/cloc,2025-11-23T02:55:03.619207,actions/upload-artifact,v4,github-action,None,None,N/A
-AlDanial-cloc,https://github.com/AlDanial/cloc,2025-11-23T02:55:03.619207,peter-evans/create-or-update-comment,v4,github-action,None,None,N/A
-AlDanial-cloc,https://github.com/AlDanial/cloc,2025-11-23T02:55:03.619207,softprops/action-gh-release,v2,github-action,None,None,N/A

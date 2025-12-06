@@ -1,3 +1,0 @@
-scan_id,target,timestamp,package,version,type,vulnerability_id,severity,fixed_version
-dkhamsing-open-source-ios-apps,https://github.com/dkhamsing/open-source-ios-apps,2025-11-22T22:35:02.619660,actions/checkout,v4,github-action,None,None,N/A
-dkhamsing-open-source-ios-apps,https://github.com/dkhamsing/open-source-ios-apps,2025-11-22T22:35:02.619660,ruby/setup-ruby,v1,github-action,None,None,N/A

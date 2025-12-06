@@ -1,2 +1,0 @@
-scan_id,target,timestamp,package,version,type,vulnerability_id,severity,fixed_version
-haoel-leetcode,https://github.com/haoel/leetcode,2025-11-12T23:50:32.964952,junit,4.7,java-archive,GHSA-269g-pwp5-87pp,Medium,4.13.1
