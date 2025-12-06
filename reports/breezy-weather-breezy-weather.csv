@@ -1,0 +1,15 @@
+scan_id,target,timestamp,package,version,type,vulnerability_id,severity,fixed_version
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,actions/checkout,1af3b93b6815bc44a9784bd300feb67ff0d1eeb3,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,actions/checkout,1af3b93b6815bc44a9784bd300feb67ff0d1eeb3,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,actions/dependency-review-action,3c4e3dcb1aa7874d2c16be7d79418e9b7efd6261,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,actions/setup-java,dded0888837ed1f317902acf8a20df0ad188d165,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,actions/setup-java,dded0888837ed1f317902acf8a20df0ad188d165,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,actions/stale,5f858e3efba33a5ca4407a664cc011ad407f2008,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,actions/upload-artifact,330a01c490aca151604b8cf639adc76d48f6c5d4,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,dessant/lock-threads,1bf7ec25051fe7c00bdd17e6a7cf3d7bfb7dc771,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,gradle-wrapper,UNKNOWN,java-archive,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,gradle/actions/setup-gradle,4d9f0ba0025fe599b4ebab900eb7f3a1d93ef4c2,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,gradle/actions/setup-gradle,4d9f0ba0025fe599b4ebab900eb7f3a1d93ef4c2,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,peter-evans/create-or-update-comment,e8674b075228eee787fea43ef493e45ece1004c9,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,r0adkll/sign-android-release,f30bdd30588842ac76044ecdbd4b6d0e3e813478,github-action,None,None,N/A
+breezy-weather-breezy-weather,https://github.com/breezy-weather/breezy-weather,2025-11-24T01:17:50.021292,softprops/action-gh-release,5be0e66d93ac7ed76da52eca8bb058f665c3a5fe,github-action,None,None,N/A

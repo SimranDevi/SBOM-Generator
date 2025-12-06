@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>SBOM Scanner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <header>
+      <h1>SBOM Scanner</h1>
+      <p>Enter a GitHub repository URL or a local path to generate SBOM and vulnerability reports.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <form id="scan-form">
+          <label for="target-input">Repository URL or path</label>
+          <input
+            id="target-input"
+            name="target"
+            type="text"
+            placeholder="https://github.com/owner/repo"
+            value="{{ default_target }}"
+            required>
+
+          <div class="options">
+            <label>
+              <input type="checkbox" id="use-cache" checked>
+              Use cache
+            </label>
+            <label>
+              <input type="checkbox" id="shallow-clone" checked>
+              Shallow clone
+            </label>
+          </div>
+
+          <button type="submit" id="scan-button">Run Scan</button>
+        </form>
+
+        <div id="status" aria-live="polite"></div>
+      </section>
+
+      <section id="result-section" class="card hidden">
+        <h2>Scan Result</h2>
+        <div id="summary"></div>
+
+        <div id="reports-links"></div>
+
+        <div class="result-columns">
+          <div class="result-panel">
+            <h3>Vulnerabilities</h3>
+            <div class="table-wrapper">
+              <table id="vulnerability-table">
+                <thead>
+                  <tr>
+                    <th>Package</th>
+                    <th>Version</th>
+                    <th>Type</th>
+                    <th>Vulnerability</th>
+                    <th>Severity</th>
+                    <th>Fixed Version</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="result-panel">
+            <h3>Dependency Tree</h3>
+            <div id="dependency-tree" class="tree"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Reports are stored in the <code>{{ reports_dir }}</code> folder.</p>
+    </footer>
+
+    <script>
+      window.SBOM_UI = {
+        reportsDir: "{{ reports_dir }}"
+      };
+    </script>
+    <script src="{{ url_for('static', filename='app.js') }}?v={{ cache_buster }}"></script>
+  </body>
+</html>
+

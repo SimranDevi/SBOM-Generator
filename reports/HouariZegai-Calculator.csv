@@ -1,0 +1,4 @@
+scan_id,target,timestamp,package,version,type,vulnerability_id,severity,fixed_version
+HouariZegai-Calculator,https://github.com/HouariZegai/Calculator,2025-11-23T13:26:23.031461,Calculator,1.0-SNAPSHOT,java-archive,None,None,N/A
+HouariZegai-Calculator,https://github.com/HouariZegai/Calculator,2025-11-23T13:26:23.031461,jackson-dataformat-yaml,2.14.2,java-archive,None,None,N/A
+HouariZegai-Calculator,https://github.com/HouariZegai/Calculator,2025-11-23T13:26:23.031461,junit-jupiter-params,5.9.2,java-archive,None,None,N/A

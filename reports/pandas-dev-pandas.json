@@ -1,0 +1,774 @@
+{
+  "scan_id": "pandas-dev-pandas",
+  "timestamp": "2025-11-23T02:42:06.000916",
+  "target": "https://github.com/pandas-dev/pandas",
+  "summary": {
+    "total_packages": 42,
+    "total_vulnerabilities": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "negligible": 0
+  },
+  "packages": [
+    {
+      "package": "./.github/actions/build_pandas",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/build_pandas",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/build_pandas",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/run-tests",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/setup-conda",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/setup-conda",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/setup-conda",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/download-artifact",
+      "version": "v6",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/github-script",
+      "version": "v8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-node",
+      "version": "v6",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "v6",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "v6",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "v6",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "v6",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/stale",
+      "version": "v10",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/upload-artifact",
+      "version": "v4",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/upload-artifact",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/upload-artifact",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "codecov/codecov-action",
+      "version": "v5",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "flake8",
+      "version": "7.1.0",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "github/codeql-action/analyze",
+      "version": "v4",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "github/codeql-action/autobuild",
+      "version": "v4",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "github/codeql-action/init",
+      "version": "v4",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "ilammy/msvc-dev-cmd",
+      "version": "v1",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "mamba-org/setup-micromamba",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "mamba-org/setup-micromamba",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "mamba-org/setup-micromamba",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "meson",
+      "version": "1.2.1",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "meson-python",
+      "version": "0.13.1",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "mymindstorm/setup-emsdk",
+      "version": "v14",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "mypy",
+      "version": "1.17.1",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pandas-dev/github-doc-previewer",
+      "version": "v0.3.2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pre-commit/action",
+      "version": "v3.0.1",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pydata-sphinx-theme",
+      "version": "0.16",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pypa/cibuildwheel",
+      "version": "v3.2.1",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pypa/gh-action-pypi-publish",
+      "version": "release/v1",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    }
+  ],
+  "dependency_graph": [
+    {
+      "type": "evident-by",
+      "parent": "mamba-org/setup-micromamba@v2",
+      "child": "c699fdbb135ea33c"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pandas-dev/github-doc-previewer@v0.3.2",
+      "child": "d6b4cd70ec18dab5"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v5",
+      "child": "9dad0238c405173e"
+    },
+    {
+      "type": "evident-by",
+      "parent": "github/codeql-action/autobuild@v4",
+      "child": "baf7713bd06bddcb"
+    },
+    {
+      "type": "evident-by",
+      "parent": "flake8@7.1.0",
+      "child": "b9326e6b8f436089"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pydata-sphinx-theme@0.16",
+      "child": "b9326e6b8f436089"
+    },
+    {
+      "type": "evident-by",
+      "parent": "./.github/actions/build_pandas@UNKNOWN",
+      "child": "9c1c975f670156dc"
+    },
+    {
+      "type": "evident-by",
+      "parent": "meson-python@0.13.1",
+      "child": "b9326e6b8f436089"
+    },
+    {
+      "type": "evident-by",
+      "parent": "mamba-org/setup-micromamba@v2",
+      "child": "9dad0238c405173e"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pre-commit/action@v3.0.1",
+      "child": "9c1c975f670156dc"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v5",
+      "child": "36b52601f1772078"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/upload-artifact@v4",
+      "child": "43976c26398b0aec"
+    },
+    {
+      "type": "evident-by",
+      "parent": "github/codeql-action/init@v4",
+      "child": "baf7713bd06bddcb"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pypa/cibuildwheel@v3.2.1",
+      "child": "36b52601f1772078"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "mamba-org/setup-micromamba@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "pandas-dev/github-doc-previewer@v0.3.2"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/checkout@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "github/codeql-action/autobuild@v4"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "flake8@7.1.0"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "pydata-sphinx-theme@0.16"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "./.github/actions/build_pandas@UNKNOWN"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "meson-python@0.13.1"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "mamba-org/setup-micromamba@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "pre-commit/action@v3.0.1"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/checkout@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/upload-artifact@v4"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "github/codeql-action/init@v4"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "pypa/cibuildwheel@v3.2.1"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "mamba-org/setup-micromamba@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "meson@1.2.1"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/setup-python@v6"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "./.github/actions/setup-conda@UNKNOWN"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/github-script@v8"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "pypa/gh-action-pypi-publish@release/v1"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "mymindstorm/setup-emsdk@v14"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "./.github/actions/build_pandas@UNKNOWN"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/download-artifact@v6"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/upload-artifact@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/checkout@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "./.github/actions/run-tests@UNKNOWN"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "./.github/actions/setup-conda@UNKNOWN"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/upload-artifact@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "codecov/codecov-action@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/setup-python@v6"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/checkout@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "github/codeql-action/analyze@v4"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/setup-python@v6"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/checkout@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "mypy@1.17.1"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "ilammy/msvc-dev-cmd@v1"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "./.github/actions/build_pandas@UNKNOWN"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/setup-python@v6"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "./.github/actions/setup-conda@UNKNOWN"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/checkout@v5"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/stale@v10"
+    },
+    {
+      "type": "contains",
+      "parent": "87cb581fab47ec86c0adf6d5d696134ade66abfc818978b6676e88d312bc95cf",
+      "child": "actions/setup-node@v6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "mamba-org/setup-micromamba@v2",
+      "child": "36b52601f1772078"
+    },
+    {
+      "type": "evident-by",
+      "parent": "meson@1.2.1",
+      "child": "b9326e6b8f436089"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-python@v6",
+      "child": "36b52601f1772078"
+    },
+    {
+      "type": "evident-by",
+      "parent": "./.github/actions/setup-conda@UNKNOWN",
+      "child": "9c1c975f670156dc"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/github-script@v8",
+      "child": "9b3754bbe67176cb"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pypa/gh-action-pypi-publish@release/v1",
+      "child": "36b52601f1772078"
+    },
+    {
+      "type": "evident-by",
+      "parent": "mymindstorm/setup-emsdk@v14",
+      "child": "a8f53f8e4682001f"
+    },
+    {
+      "type": "evident-by",
+      "parent": "./.github/actions/build_pandas@UNKNOWN",
+      "child": "a8f53f8e4682001f"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/download-artifact@v6",
+      "child": "36b52601f1772078"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/upload-artifact@v5",
+      "child": "85d2fddee186244c"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v5",
+      "child": "a8f53f8e4682001f"
+    },
+    {
+      "type": "evident-by",
+      "parent": "./.github/actions/run-tests@UNKNOWN",
+      "child": "a8f53f8e4682001f"
+    },
+    {
+      "type": "evident-by",
+      "parent": "./.github/actions/setup-conda@UNKNOWN",
+      "child": "a8f53f8e4682001f"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/upload-artifact@v5",
+      "child": "36b52601f1772078"
+    },
+    {
+      "type": "evident-by",
+      "parent": "codecov/codecov-action@v5",
+      "child": "43976c26398b0aec"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-python@v6",
+      "child": "a8f53f8e4682001f"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v5",
+      "child": "baf7713bd06bddcb"
+    },
+    {
+      "type": "evident-by",
+      "parent": "github/codeql-action/analyze@v4",
+      "child": "baf7713bd06bddcb"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-python@v6",
+      "child": "9c1c975f670156dc"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v5",
+      "child": "9c1c975f670156dc"
+    },
+    {
+      "type": "evident-by",
+      "parent": "mypy@1.17.1",
+      "child": "b9326e6b8f436089"
+    },
+    {
+      "type": "evident-by",
+      "parent": "ilammy/msvc-dev-cmd@v1",
+      "child": "36b52601f1772078"
+    },
+    {
+      "type": "evident-by",
+      "parent": "./.github/actions/build_pandas@UNKNOWN",
+      "child": "85d2fddee186244c"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-python@v6",
+      "child": "9dad0238c405173e"
+    },
+    {
+      "type": "evident-by",
+      "parent": "./.github/actions/setup-conda@UNKNOWN",
+      "child": "85d2fddee186244c"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v5",
+      "child": "85d2fddee186244c"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/stale@v10",
+      "child": "eea6b2ca40b61ca7"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-node@v6",
+      "child": "a8f53f8e4682001f"
+    }
+  ]
+}

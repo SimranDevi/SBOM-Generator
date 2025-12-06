@@ -1,0 +1,82 @@
+{
+  "scan_id": "HouariZegai-Calculator",
+  "timestamp": "2025-11-23T13:26:23.031461",
+  "target": "https://github.com/HouariZegai/Calculator",
+  "summary": {
+    "total_packages": 3,
+    "total_vulnerabilities": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "negligible": 0
+  },
+  "packages": [
+    {
+      "package": "Calculator",
+      "version": "1.0-SNAPSHOT",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "jackson-dataformat-yaml",
+      "version": "2.14.2",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "junit-jupiter-params",
+      "version": "5.9.2",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    }
+  ],
+  "dependency_graph": [
+    {
+      "type": "contains",
+      "parent": "185d7dd1171b91a240c42bb428f9f0684b4bdf423049f251aa7103255e758ec3",
+      "child": "Calculator@1.0-SNAPSHOT"
+    },
+    {
+      "type": "contains",
+      "parent": "185d7dd1171b91a240c42bb428f9f0684b4bdf423049f251aa7103255e758ec3",
+      "child": "jackson-dataformat-yaml@2.14.2"
+    },
+    {
+      "type": "contains",
+      "parent": "185d7dd1171b91a240c42bb428f9f0684b4bdf423049f251aa7103255e758ec3",
+      "child": "junit-jupiter-params@5.9.2"
+    },
+    {
+      "type": "evident-by",
+      "parent": "Calculator@1.0-SNAPSHOT",
+      "child": "44ab95a548b6a651"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "jackson-dataformat-yaml@2.14.2",
+      "child": "Calculator@1.0-SNAPSHOT"
+    },
+    {
+      "type": "evident-by",
+      "parent": "jackson-dataformat-yaml@2.14.2",
+      "child": "44ab95a548b6a651"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "junit-jupiter-params@5.9.2",
+      "child": "Calculator@1.0-SNAPSHOT"
+    },
+    {
+      "type": "evident-by",
+      "parent": "junit-jupiter-params@5.9.2",
+      "child": "44ab95a548b6a651"
+    }
+  ]
+}

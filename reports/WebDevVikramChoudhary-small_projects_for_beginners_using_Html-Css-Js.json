@@ -1,0 +1,16 @@
+{
+  "scan_id": "WebDevVikramChoudhary-small_projects_for_beginners_using_Html-Css-Js",
+  "timestamp": "2025-11-16T22:39:11.026756",
+  "target": "https://github.com/WebDevVikramChoudhary/small_projects_for_beginners_using_Html-Css-Js",
+  "summary": {
+    "total_packages": 0,
+    "total_vulnerabilities": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "negligible": 0
+  },
+  "packages": [],
+  "dependency_graph": []
+}

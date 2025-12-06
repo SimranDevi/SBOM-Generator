@@ -1,0 +1,724 @@
+{
+  "scan_id": "opencv-opencv",
+  "timestamp": "2025-12-01T23:39:48.470535",
+  "target": "https://github.com/opencv/opencv",
+  "summary": {
+    "total_packages": 35,
+    "total_vulnerabilities": 2,
+    "critical": 0,
+    "high": 0,
+    "medium": 2,
+    "low": 0,
+    "negligible": 0
+  },
+  "packages": [
+    {
+      "package": "actions/checkout",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "geronimo-atinject_1.0_spec",
+      "version": "1.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "gradle-wrapper",
+      "version": "4.6",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "gradle-wrapper",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "junit",
+      "version": "4.11",
+      "type": "java-archive",
+      "vulnerability_id": "GHSA-269g-pwp5-87pp",
+      "severity": "Medium",
+      "fixed_version": "4.13.1"
+    },
+    {
+      "package": "junit",
+      "version": "4.11",
+      "type": "java-archive",
+      "vulnerability_id": "GHSA-269g-pwp5-87pp",
+      "severity": "Medium",
+      "fixed_version": "4.13.1"
+    },
+    {
+      "package": "junit",
+      "version": "4.8.1",
+      "type": "java-archive",
+      "vulnerability_id": "GHSA-269g-pwp5-87pp",
+      "severity": "Medium",
+      "fixed_version": "4.13.1"
+    },
+    {
+      "package": "junit",
+      "version": "4.8.1",
+      "type": "java-archive",
+      "vulnerability_id": "GHSA-269g-pwp5-87pp",
+      "severity": "Medium",
+      "fixed_version": "4.13.1"
+    },
+    {
+      "package": "opencv",
+      "version": "4.12.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv-it",
+      "version": "4.12.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv-parent",
+      "version": "4.12.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-4.x-Android-SDK.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-ARM64-Debug.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-ARM64.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-RISCV.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-U20-Cuda.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-U20-OpenVINO.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-docs.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-iOS.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-ARM64-Vulkan.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-ARM64.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-x86_64.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-Linux.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-Windows.yaml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "opencv/ci-gha-workflow/.github/workflows/OCV-timvx-backend-tests-4.x.yml",
+      "version": "main",
+      "type": "github-action-workflow",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "org.apache.karaf.log.core",
+      "version": "4.0.6",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "org.osgi.compendium",
+      "version": "4.3.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "org.osgi.core",
+      "version": "4.3.1",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pax-exam-container-karaf",
+      "version": "4.8.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pax-exam-junit4",
+      "version": "4.8.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pax-logging-api",
+      "version": "1.8.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pax-url-aether",
+      "version": "1.6.0",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "sbt-launch",
+      "version": "0.12.1",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "slf4j-api",
+      "version": "1.7.24",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "slf4j-simple",
+      "version": "1.7.24",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    }
+  ],
+  "dependency_graph": [
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-Linux.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-Windows.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-4.x-Android-SDK.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "org.apache.karaf.log.core@4.0.6",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "org.apache.karaf.log.core@4.0.6",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pax-exam-container-karaf@4.8.0",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "pax-exam-container-karaf@4.8.0",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-docs.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-ARM64-Debug.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-python@v2",
+      "child": "5ef89ec38ce5df4a"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-U20-OpenVINO.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "slf4j-api@1.7.24",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "slf4j-api@1.7.24",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "gradle-wrapper@UNKNOWN",
+      "child": "9964bd0a647c185b"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pax-exam-junit4@4.8.0",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "pax-exam-junit4@4.8.0",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-iOS.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-RISCV.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "org.osgi.core@4.3.1",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "org.osgi.core@4.3.1",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "geronimo-atinject_1.0_spec@1.0",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "geronimo-atinject_1.0_spec@1.0",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-ARM64.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "sbt-launch@0.12.1",
+      "child": "21302adbea52f992"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv@4.12.0",
+      "child": "2d6e4ee42760674b"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "opencv@4.12.0",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "org.osgi.compendium@4.3.0",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "org.osgi.compendium@4.3.0",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-Linux.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-Windows.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-4.x-Android-SDK.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "org.apache.karaf.log.core@4.0.6"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "pax-exam-container-karaf@4.8.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-docs.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-ARM64-Debug.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "actions/setup-python@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-U20-OpenVINO.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "slf4j-api@1.7.24"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "gradle-wrapper@UNKNOWN"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "pax-exam-junit4@4.8.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-iOS.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-RISCV.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "org.osgi.core@4.3.1"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "geronimo-atinject_1.0_spec@1.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-ARM64.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "sbt-launch@0.12.1"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv@4.12.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "org.osgi.compendium@4.3.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-U20-Cuda.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "pax-url-aether@1.6.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "actions/checkout@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-ARM64-Vulkan.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "pax-logging-api@1.8.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "gradle-wrapper@4.6"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "junit@4.8.1"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "slf4j-simple@1.7.24"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-ARM64.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-x86_64.yaml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv/ci-gha-workflow/.github/workflows/OCV-timvx-backend-tests-4.x.yml@main"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "junit@4.11"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv-parent@4.12.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "contains",
+      "parent": "ab1de1bb68be957e6253c2570979ff9bb76af78cfa579f3e424933cbc7fa3e01",
+      "child": "actions/checkout@v2"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-U20-Cuda.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pax-url-aether@1.6.0",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "pax-url-aether@1.6.0",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v2",
+      "child": "5ef89ec38ce5df4a"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-ARM64-Vulkan.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "pax-logging-api@1.8.0",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "pax-logging-api@1.8.0",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "gradle-wrapper@4.6",
+      "child": "9847832986888bf9"
+    },
+    {
+      "type": "evident-by",
+      "parent": "junit@4.8.1",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "junit@4.8.1",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "slf4j-simple@1.7.24",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "slf4j-simple@1.7.24",
+      "child": "opencv-it@4.12.0"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-ARM64.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-PR-4.x-macOS-x86_64.yaml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv/ci-gha-workflow/.github/workflows/OCV-timvx-backend-tests-4.x.yml@main",
+      "child": "bf993d684cd414e6"
+    },
+    {
+      "type": "evident-by",
+      "parent": "junit@4.11",
+      "child": "2e2a24f686ff1881"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv-parent@4.12.0",
+      "child": "726814da34bc12f1"
+    },
+    {
+      "type": "evident-by",
+      "parent": "opencv-it@4.12.0",
+      "child": "f203a279b50da0af"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v2",
+      "child": "3b572b2124d709ef"
+    }
+  ]
+}

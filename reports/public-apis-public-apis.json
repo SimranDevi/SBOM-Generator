@@ -1,0 +1,272 @@
+{
+  "scan_id": "public-apis-public-apis",
+  "timestamp": "2025-11-23T02:56:55.746071",
+  "target": "https://github.com/public-apis/public-apis",
+  "summary": {
+    "total_packages": 11,
+    "total_vulnerabilities": 11,
+    "critical": 0,
+    "high": 2,
+    "medium": 8,
+    "low": 1,
+    "negligible": 0
+  },
+  "packages": [
+    {
+      "package": "actions/checkout",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "v2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "certifi",
+      "version": "2021.10.8",
+      "type": "python",
+      "vulnerability_id": "GHSA-xqr8-7jwr-rhp7",
+      "severity": "High",
+      "fixed_version": "2023.7.22"
+    },
+    {
+      "package": "certifi",
+      "version": "2021.10.8",
+      "type": "python",
+      "vulnerability_id": "GHSA-43fp-rhv2-5gv8",
+      "severity": "Medium",
+      "fixed_version": "2022.12.07"
+    },
+    {
+      "package": "certifi",
+      "version": "2021.10.8",
+      "type": "python",
+      "vulnerability_id": "GHSA-248v-346w-9cwc",
+      "severity": "Low",
+      "fixed_version": "2024.7.4"
+    },
+    {
+      "package": "charset-normalizer",
+      "version": "2.0.10",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "idna",
+      "version": "3.3",
+      "type": "python",
+      "vulnerability_id": "GHSA-jjg7-2v4v-x38h",
+      "severity": "Medium",
+      "fixed_version": "3.7"
+    },
+    {
+      "package": "requests",
+      "version": "2.27.1",
+      "type": "python",
+      "vulnerability_id": "GHSA-j8r2-6x86-q33q",
+      "severity": "Medium",
+      "fixed_version": "2.31.0"
+    },
+    {
+      "package": "requests",
+      "version": "2.27.1",
+      "type": "python",
+      "vulnerability_id": "GHSA-9wx4-h78v-vm56",
+      "severity": "Medium",
+      "fixed_version": "2.32.0"
+    },
+    {
+      "package": "requests",
+      "version": "2.27.1",
+      "type": "python",
+      "vulnerability_id": "GHSA-9hjg-9r4m-mvj7",
+      "severity": "Medium",
+      "fixed_version": "2.32.4"
+    },
+    {
+      "package": "urllib3",
+      "version": "1.26.8",
+      "type": "python",
+      "vulnerability_id": "GHSA-v845-jxx5-vc9f",
+      "severity": "High",
+      "fixed_version": "1.26.17"
+    },
+    {
+      "package": "urllib3",
+      "version": "1.26.8",
+      "type": "python",
+      "vulnerability_id": "GHSA-pq67-6m6q-mj2v",
+      "severity": "Medium",
+      "fixed_version": "2.5.0"
+    },
+    {
+      "package": "urllib3",
+      "version": "1.26.8",
+      "type": "python",
+      "vulnerability_id": "GHSA-g4mx-q9vg-27p4",
+      "severity": "Medium",
+      "fixed_version": "1.26.18"
+    },
+    {
+      "package": "urllib3",
+      "version": "1.26.8",
+      "type": "python",
+      "vulnerability_id": "GHSA-34jh-p97f-mpxf",
+      "severity": "Medium",
+      "fixed_version": "1.26.19"
+    }
+  ],
+  "dependency_graph": [
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-python@v2",
+      "child": "4a753843bbf4943d"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-python@v2",
+      "child": "f70d8e076ea38020"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "actions/setup-python@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "actions/setup-python@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "actions/checkout@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "certifi@2021.10.8"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "actions/setup-python@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "actions/checkout@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "actions/checkout@v2"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "idna@3.3"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "requests@2.27.1"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "urllib3@1.26.8"
+    },
+    {
+      "type": "contains",
+      "parent": "475c2eec57783b7edbe4577417633df4ee5d881eb3b6dbb1f26cd723e6054f54",
+      "child": "charset-normalizer@2.0.10"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v2",
+      "child": "edfc168faa64be41"
+    },
+    {
+      "type": "evident-by",
+      "parent": "certifi@2021.10.8",
+      "child": "5c33a04f98ccd5d9"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/setup-python@v2",
+      "child": "edfc168faa64be41"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v2",
+      "child": "4a753843bbf4943d"
+    },
+    {
+      "type": "evident-by",
+      "parent": "actions/checkout@v2",
+      "child": "f70d8e076ea38020"
+    },
+    {
+      "type": "evident-by",
+      "parent": "idna@3.3",
+      "child": "5c33a04f98ccd5d9"
+    },
+    {
+      "type": "evident-by",
+      "parent": "requests@2.27.1",
+      "child": "5c33a04f98ccd5d9"
+    },
+    {
+      "type": "evident-by",
+      "parent": "urllib3@1.26.8",
+      "child": "5c33a04f98ccd5d9"
+    },
+    {
+      "type": "evident-by",
+      "parent": "charset-normalizer@2.0.10",
+      "child": "5c33a04f98ccd5d9"
+    }
+  ]
+}

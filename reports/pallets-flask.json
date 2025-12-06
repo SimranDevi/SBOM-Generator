@@ -1,0 +1,369 @@
+{
+  "scan_id": "pallets-flask",
+  "timestamp": "2025-11-13T00:18:57.143960",
+  "target": "https://github.com/pallets/flask",
+  "summary": {
+    "total_packages": 37,
+    "total_vulnerabilities": 9,
+    "critical": 0,
+    "high": 1,
+    "medium": 8,
+    "low": 0,
+    "negligible": 0
+  },
+  "packages": [
+    {
+      "package": "actions/cache",
+      "version": "0400d5f644dc74513175e3cd8d07132dd4860809",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/cache",
+      "version": "0400d5f644dc74513175e3cd8d07132dd4860809",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/download-artifact",
+      "version": "634f93cb2916e3fdff6788551b99b062d0335ce0",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "a26af69be951a213d495a4c3e4e4022e16d87065",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "a26af69be951a213d495a4c3e4e4022e16d87065",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-python",
+      "version": "a26af69be951a213d495a4c3e4e4022e16d87065",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/upload-artifact",
+      "version": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "amqp",
+      "version": "5.1.1",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "astral-sh/setup-uv",
+      "version": "d9e0f98d3fc6adb07d1e3d37f3043649ddad06a1",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "astral-sh/setup-uv",
+      "version": "d9e0f98d3fc6adb07d1e3d37f3043649ddad06a1",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "astral-sh/setup-uv",
+      "version": "d9e0f98d3fc6adb07d1e3d37f3043649ddad06a1",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "async-timeout",
+      "version": "4.0.2",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "billiard",
+      "version": "3.6.4.0",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "blinker",
+      "version": "1.6.2",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "celery",
+      "version": "5.2.7",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "click",
+      "version": "8.1.3",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "click-didyoumean",
+      "version": "0.3.0",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "click-plugins",
+      "version": "1.1.1",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "click-repl",
+      "version": "0.2.0",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "dessant/lock-threads",
+      "version": "1bf7ec25051fe7c00bdd17e6a7cf3d7bfb7dc771",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "flask",
+      "version": "2.3.2",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "itsdangerous",
+      "version": "2.1.2",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "jinja2",
+      "version": "3.1.2",
+      "type": "python",
+      "vulnerability_id": "GHSA-q2x7-8rv6-6q7h",
+      "severity": "Medium",
+      "fixed_version": "3.1.5"
+    },
+    {
+      "package": "jinja2",
+      "version": "3.1.2",
+      "type": "python",
+      "vulnerability_id": "GHSA-h75v-3vvj-5mfj",
+      "severity": "Medium",
+      "fixed_version": "3.1.4"
+    },
+    {
+      "package": "jinja2",
+      "version": "3.1.2",
+      "type": "python",
+      "vulnerability_id": "GHSA-h5c8-rqwp-cp95",
+      "severity": "Medium",
+      "fixed_version": "3.1.3"
+    },
+    {
+      "package": "jinja2",
+      "version": "3.1.2",
+      "type": "python",
+      "vulnerability_id": "GHSA-gmj6-6f8f-6699",
+      "severity": "Medium",
+      "fixed_version": "3.1.5"
+    },
+    {
+      "package": "jinja2",
+      "version": "3.1.2",
+      "type": "python",
+      "vulnerability_id": "GHSA-cpwx-vrp4-4pq7",
+      "severity": "Medium",
+      "fixed_version": "3.1.6"
+    },
+    {
+      "package": "kombu",
+      "version": "5.2.4",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "markupsafe",
+      "version": "2.1.2",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pre-commit-ci/lite-action",
+      "version": "5d6cc0eb514c891a40562a58a8e71576c5c7fb43",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "prompt-toolkit",
+      "version": "3.0.38",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pypa/gh-action-pypi-publish",
+      "version": "76f52bc884231f62b9a034ebfe128415bbaabdfc",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "pytz",
+      "version": "2023.3",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "redis",
+      "version": "4.5.4",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "six",
+      "version": "1.16.0",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "vine",
+      "version": "5.0.0",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "wcwidth",
+      "version": "0.2.6",
+      "type": "python",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "werkzeug",
+      "version": "2.3.3",
+      "type": "python",
+      "vulnerability_id": "GHSA-2g68-c3qc-8985",
+      "severity": "High",
+      "fixed_version": "3.0.3"
+    },
+    {
+      "package": "werkzeug",
+      "version": "2.3.3",
+      "type": "python",
+      "vulnerability_id": "GHSA-q34m-jh98-gwm2",
+      "severity": "Medium",
+      "fixed_version": "3.0.6"
+    },
+    {
+      "package": "werkzeug",
+      "version": "2.3.3",
+      "type": "python",
+      "vulnerability_id": "GHSA-hrfv-mqp8-q5rw",
+      "severity": "Medium",
+      "fixed_version": "2.3.8"
+    },
+    {
+      "package": "werkzeug",
+      "version": "2.3.3",
+      "type": "python",
+      "vulnerability_id": "GHSA-f9vj-2wh5-fj8j",
+      "severity": "Medium",
+      "fixed_version": "3.0.6"
+    }
+  ],
+  "dependency_graph": []
+}

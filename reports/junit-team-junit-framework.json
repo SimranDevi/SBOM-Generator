@@ -1,0 +1,504 @@
+{
+  "scan_id": "junit-team-junit-framework",
+  "timestamp": "2025-11-13T00:16:05.713328",
+  "target": "https://github.com/junit-team/junit-framework",
+  "summary": {
+    "total_packages": 57,
+    "total_vulnerabilities": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "negligible": 0
+  },
+  "packages": [
+    {
+      "package": "./.github/actions/main-build",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/maven-central-user-token",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/run-gradle",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/run-gradle",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/run-gradle",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/run-gradle",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/run-gradle",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/run-gradle",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/setup-test-jdk",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./.github/actions/setup-test-jdk",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "./junit-framework/.github/actions/maven-central-user-token",
+      "version": "UNKNOWN",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/attest-build-provenance",
+      "version": "977bb373ede98d70efdf65b84cb5f73e068dcc2a",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/attest-build-provenance",
+      "version": "977bb373ede98d70efdf65b84cb5f73e068dcc2a",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/checkout",
+      "version": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/github-script",
+      "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/github-script",
+      "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/github-script",
+      "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/github-script",
+      "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-java",
+      "version": "dded0888837ed1f317902acf8a20df0ad188d165",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-java",
+      "version": "dded0888837ed1f317902acf8a20df0ad188d165",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-java",
+      "version": "dded0888837ed1f317902acf8a20df0ad188d165",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-java",
+      "version": "dded0888837ed1f317902acf8a20df0ad188d165",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/setup-java",
+      "version": "dded0888837ed1f317902acf8a20df0ad188d165",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/stale",
+      "version": "5f858e3efba33a5ca4407a664cc011ad407f2008",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/upload-artifact",
+      "version": "330a01c490aca151604b8cf639adc76d48f6c5d4",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/upload-artifact",
+      "version": "330a01c490aca151604b8cf639adc76d48f6c5d4",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "actions/upload-artifact",
+      "version": "330a01c490aca151604b8cf639adc76d48f6c5d4",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "codecov/codecov-action",
+      "version": "5a1091511ad55cbe89839c7260b706298ca349f7",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "gh",
+      "version": "1436-invalid-nested-class-file",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "github/codeql-action/analyze",
+      "version": "0499de31b99561a6d14a36a5f662c2a54f91beee",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "github/codeql-action/init",
+      "version": "0499de31b99561a6d14a36a5f662c2a54f91beee",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "github/codeql-action/upload-sarif",
+      "version": "0499de31b99561a6d14a36a5f662c2a54f91beee",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "graalvm/setup-graalvm",
+      "version": "eec48106e0bf45f2976c2ff0c3e22395cced8243",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "gradle-wrapper",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "gradle/actions/dependency-submission",
+      "version": "4d9f0ba0025fe599b4ebab900eb7f3a1d93ef4c2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "gradle/actions/setup-gradle",
+      "version": "4d9f0ba0025fe599b4ebab900eb7f3a1d93ef4c2",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "jartest",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "jartest-shadowed",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "junit",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "junit-jupiter",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "junit-platform-commons",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "junit-platform-reporting",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "junit-vintage-engine",
+      "version": "UNKNOWN",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "maven-starter",
+      "version": "1.0-SNAPSHOT",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "maven-surefire-compatibility",
+      "version": "1.0-SNAPSHOT",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "oracle-actions/setup-java",
+      "version": "fff43251af9936a0e6a4d5d0946e14f1680e9b6b",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "ossf/scorecard-action",
+      "version": "4eaacf0543bb3f2c246792bd56e8cdeffafb205a",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "sbt/setup-sbt",
+      "version": "3e125ece5c3e5248e18da9ed8d2cce3d335ec8dd",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "vintage",
+      "version": "1.0-SNAPSHOT",
+      "type": "java-archive",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    },
+    {
+      "package": "zizmorcore/zizmor-action",
+      "version": "e673c3917a1aef3c65c972347ed84ccd013ecda4",
+      "type": "github-action",
+      "vulnerability_id": "None",
+      "severity": "None",
+      "fixed_version": "N/A"
+    }
+  ],
+  "dependency_graph": [
+    {
+      "type": "dependency-of",
+      "parent": "junit-platform-reporting@UNKNOWN",
+      "child": "maven-starter@1.0-SNAPSHOT"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "junit@UNKNOWN",
+      "child": "vintage@1.0-SNAPSHOT"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "junit-jupiter@UNKNOWN",
+      "child": "maven-surefire-compatibility@1.0-SNAPSHOT"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "junit-jupiter@UNKNOWN",
+      "child": "maven-starter@1.0-SNAPSHOT"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "junit-vintage-engine@UNKNOWN",
+      "child": "vintage@1.0-SNAPSHOT"
+    },
+    {
+      "type": "dependency-of",
+      "parent": "junit-platform-commons@UNKNOWN",
+      "child": "maven-starter@1.0-SNAPSHOT"
+    }
+  ]
+}
